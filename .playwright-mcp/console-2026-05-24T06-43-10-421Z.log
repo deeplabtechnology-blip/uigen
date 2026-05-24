@@ -1,0 +1,26 @@
+[     136ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[     432ms] [LOG] [Fast Refresh] done in 397ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[    1931ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_2ce9398a._.js:16383
+[   14354ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   14436ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   14916ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js:0
+[   14916ms] [ERROR] Refused to execute script from 'https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled. @ about:srcdoc:0
+[   15275ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react-dom@19/umd/react-dom.development.js:0
+[   15277ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   15309ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   15318ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js:0
+[   15318ms] [ERROR] Refused to execute script from 'https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled. @ about:srcdoc:0
+[   15319ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react-dom@19/umd/react-dom.development.js:0
+[   15329ms] [ERROR] Refused to execute script from 'https://cdn.jsdelivr.net/npm/react-dom@19/umd/react-dom.development.js' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled. @ about:srcdoc:0
+[   15416ms] Error: React UMD not available
+    at about:srcdoc:116:13
+[   16674ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   16700ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   16702ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js:0
+[   16702ms] [ERROR] Refused to execute script from 'https://cdn.jsdelivr.net/npm/react@19/umd/react.development.js' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled. @ about:srcdoc:0
+[   16702ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cdn.jsdelivr.net/npm/react-dom@19/umd/react-dom.development.js:0
+[   16703ms] [ERROR] Refused to execute script from 'https://cdn.jsdelivr.net/npm/react-dom@19/umd/react-dom.development.js' because its MIME type ('text/plain') is not executable, and strict MIME type checking is enabled. @ about:srcdoc:0
+[   16795ms] Error: React UMD not available
+    at about:srcdoc:116:13
+[  183384ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  183683ms] [LOG] [Fast Refresh] done in 389ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847

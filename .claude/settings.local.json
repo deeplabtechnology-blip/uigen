@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(PLAYWRIGHT_BROWSERS_PATH=/home/baba/.cache/ms-playwright npx playwright *)",
+      "mcp__playwright",
+      "Read(//home/baba/.claude/**)",
+      "Read(//home/baba/.config/claude/**)",
+      "Bash(npx playwright *)",
+      "Read(//usr/bin/**)",
+      "Read(//snap/bin/**)",
+      "Bash(curl *)",
+      "Read(//opt/google/chrome/**)",
+      "Read(//home/baba/.cache/ms-playwright/**)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

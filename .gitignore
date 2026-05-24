@@ -4,3 +4,9 @@ CLAUDE.local.md
 node_modules/
 .next/
 prisma/dev.db
+
+# Browser test artifacts
+.playwright-mcp/
+
+# Build artifacts
+*.tsbuildinfo
